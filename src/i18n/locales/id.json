@@ -1,0 +1,41 @@
+{
+  "app": {
+    "name": "Cloneind",
+    "tagline": "Satu Mesin. Identitas Tak Terbatas."
+  },
+  "nav": {
+    "dashboard": "Beranda",
+    "profiles": "Profil",
+    "proxy": "Proxy",
+    "groups": "Grup",
+    "trash": "Sampah",
+    "extensions": "Ekstensi",
+    "automation": "Otomasi",
+    "team": "Tim",
+    "settings": "Pengaturan"
+  },
+  "actions": {
+    "create": "Buat",
+    "edit": "Edit",
+    "delete": "Hapus",
+    "launch": "Luncurkan",
+    "stop": "Hentikan",
+    "save": "Simpan",
+    "cancel": "Batal",
+    "import": "Impor",
+    "export": "Ekspor",
+    "search": "Cari profil..."
+  },
+  "empty": {
+    "profiles": "Belum ada profil",
+    "profiles_desc": "Buat profil browser pertama untuk memulai.",
+    "proxy": "Belum ada proxy",
+    "proxy_desc": "Tambahkan proxy untuk merutekan lalu lintas browser melalui IP berbeda.",
+    "groups": "Belum ada grup",
+    "groups_desc": "Organisir profil ke dalam grup untuk pengelolaan yang lebih mudah.",
+    "trash": "Sampah kosong",
+    "trash_desc": "Profil yang dihapus akan muncul di sini selama 30 hari sebelum penghapusan permanen.",
+    "extensions": "Belum ada ekstensi",
+    "team": "Belum ada tim"
+  }
+}

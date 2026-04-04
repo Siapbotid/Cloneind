@@ -1,0 +1,41 @@
+{
+  "app": {
+    "name": "Cloneind",
+    "tagline": "One Machine. Unlimited Identities."
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "profiles": "Profiles",
+    "proxy": "Proxy",
+    "groups": "Groups",
+    "trash": "Trash",
+    "extensions": "Extensions",
+    "automation": "Automation",
+    "team": "Team",
+    "settings": "Settings"
+  },
+  "actions": {
+    "create": "Create",
+    "edit": "Edit",
+    "delete": "Delete",
+    "launch": "Launch",
+    "stop": "Stop",
+    "save": "Save",
+    "cancel": "Cancel",
+    "import": "Import",
+    "export": "Export",
+    "search": "Search profiles..."
+  },
+  "empty": {
+    "profiles": "No profiles yet",
+    "profiles_desc": "Create your first browser profile to get started.",
+    "proxy": "No proxies added",
+    "proxy_desc": "Add proxies to route your browser traffic through different IPs.",
+    "groups": "No groups created",
+    "groups_desc": "Organize your profiles into groups for easier management.",
+    "trash": "Trash is empty",
+    "trash_desc": "Deleted profiles will appear here for 30 days before permanent removal.",
+    "extensions": "No extensions installed",
+    "team": "No team yet"
+  }
+}
